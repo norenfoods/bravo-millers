@@ -38,7 +38,7 @@ export const FEATURED_PRODUCTS: FeaturedProduct[] = [
       "Olive Japan 2025 · Gold · Monovarietal Coratina",
       "Sol d'Oro 2026 · Gran Menzione · Monovarietal Coratina",
     ],
-    giftBadge: "Buy 1 get 1 Olio Mimì Coratina 500ml · 限时买一赠一 Olio Mimì Coratina 500ml 一瓶",
+    giftBadge: "限时买一赠一 · 再送一瓶咪咪",
   },
   {
     slug: "fonte-di-foiano-grand-cru",
